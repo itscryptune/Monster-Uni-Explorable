@@ -12,3 +12,5 @@
 > I added two corridors with different floor costs. Checked the shortcut, undo and movement restrictions, and made the corridor reset for a different student. Used AI assistance to plan, debug and fix errors and puzzle help. 
 
 > I added the hallway with three doors I took from `canva` and two fixed crowds sets. Watching them made it easier to see why one hiding place is better than another. Also cleared the arrival timer when leaving the lab. Used Ai to fix the issue with the `door.js`
+
+> I just noticed i missied to commit `.prettierrc`. I am not sure how it was outside of my git. Making sure it gets commited now.
