@@ -7,6 +7,7 @@ let student = "";
 
 const pages = [
   { title: "Admissions", show: admission },
+  { title: "Shadow Science", show: shadowLesson },
   { title: "Finished for now", show: finished }
 ];
 
@@ -23,12 +24,28 @@ function go(n) {
   window.scrollTo(0, 0);
 }
 
+function resetProgress() {
+  shadowRound=0; shadowDistance=3; shadowPassed=false;
+}
+
+function startStudent(name) {
+  if (name !== student) resetProgress();
+  student = name;
+  next();
+}
+
 function next() {
   go(page + 1);
 }
 
 
 function finished() {
-  scene.innerHTML = '<article><h2>Finished for now.</h2><p>Use Back to return to admissions.</p></article>';
+  scene.innerHTML = '<article class="course"><h2>Finished for now.</h2><p>Use Back to revisit the experiment.</p></article>';
 }
-render();
+characterReady.then(() => {
+  const missing = Object.keys(drawings).filter(name => !characters[name]);
+  const notice = el("artNotice");
+  notice.hidden = missing.length === 0;
+  notice.textContent = missing.length ? "Could not load: " + missing.map(name => drawings[name]).join(", ") + ". Check the artwork files and reload. You can still use the lessons." : "";
+  render();
+});

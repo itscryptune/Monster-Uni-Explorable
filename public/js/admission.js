@@ -18,8 +18,7 @@ function admission(){
     '</div>';
   const nameInput=el("studentName");
   function enroll(){
-    student=nameInput.value.trim() || "Monster";
-    next();
+    startStudent(nameInput.value.trim() || "Monster");
   }
   el("enrollButton").onclick=enroll;
   nameInput.onkeydown=e=>{
