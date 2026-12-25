@@ -9,6 +9,7 @@ const pages = [
   { title: "Admissions", show: admission },
   { title: "Shadow Science", show: shadowLesson },
   { title: "Sneaking", show: sneakLesson },
+  { title: "Doorology", show: doorLesson, leave: leaveDoors },
   { title: "Finished for now", show: finished }
 ];
 
@@ -20,6 +21,7 @@ function render() {
 }
 
 function go(n) {
+  if (pages[page].leave) pages[page].leave();
   page = Math.max(0, Math.min(pages.length - 1, n));
   render();
   window.scrollTo(0, 0);
@@ -28,6 +30,7 @@ function go(n) {
 function resetProgress() {
   shadowRound=0; shadowDistance=3; shadowPassed=false;
   sneakRound=0; path=[]; routePassed=false;
+  doorRound=0; chosenDoor=-1; resetDoorTrial();
 }
 
 function startStudent(name) {

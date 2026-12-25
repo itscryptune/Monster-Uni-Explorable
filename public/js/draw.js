@@ -29,6 +29,14 @@ function txt(g,s,x,y,size=13,color="#292b24",align="left",font="Arial"){
 }
 
 const pen = "#454438";
+function oval(g,x,y,rx,ry,fill,stroke="#292b24",width=2){
+  g.beginPath();g.ellipse(x,y,rx,ry,0,0,Math.PI*2);if(fill){g.fillStyle=fill;g.fill();}if(stroke){g.strokeStyle=stroke;g.lineWidth=width;g.stroke();}
+}
+function inkShape(g,draw,fill=null,stroke=pen,width=1.9){
+  g.beginPath();draw(g);
+  if(fill){g.fillStyle=fill;g.fill();}
+  if(stroke){g.strokeStyle=stroke;g.lineWidth=width;g.stroke();}
+}
 const characters = {};
 const characterReady = Promise.all(Object.entries(drawings).map(([name,src])=>{
   const image=new Image();
@@ -39,7 +47,7 @@ const characterReady = Promise.all(Object.entries(drawings).map(([name,src])=>{
   });
 }));
 
-function monster(g,name,x,ground,height){
+function monster(g,name,x,ground,height,flip=false){
   const image=characters[name];
   if(!image||!image.naturalWidth){
     rect(g,x-height/3,ground-height,height*2/3,height,"#a2b08c",pen,1);
@@ -49,6 +57,7 @@ function monster(g,name,x,ground,height){
   const width=height*image.naturalWidth/image.naturalHeight;
   g.save();
   g.translate(x,ground);
+  if(flip)g.scale(-1,1);
   g.imageSmoothingEnabled=true;
   g.drawImage(image,-width/2,-height,width,height);
   g.restore();
