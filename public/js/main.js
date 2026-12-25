@@ -11,6 +11,7 @@ const pages = [
   { title: "Sneaking", show: sneakLesson },
   { title: "Doorology", show: doorLesson, leave: leaveDoors },
   { title: "Human Studies", show: memoryLesson, leave: leaveMemory },
+  { title: "Final exam", show: finalExam },
   { title: "Finished for now", show: finished }
 ];
 
@@ -33,6 +34,7 @@ function resetProgress() {
   sneakRound=0; path=[]; routePassed=false;
   doorRound=0; chosenDoor=-1; resetDoorTrial();
   clearTimeout(memoryTimer); memoryRound=0; memoryView="before"; memoryGuesses=[]; memoryPassed=false;
+  examMoment=0; examFailed=false; examScared=false;
 }
 
 function startStudent(name) {

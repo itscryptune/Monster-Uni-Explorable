@@ -16,3 +16,5 @@
 > I just noticed i missied to commit `.prettierrc`. I am not sure how it was outside of my git. Making sure it gets commited now.
 
 > I added the desk trials using the existing monster photos. Kept the tile buttons in place when guessing, and added a colour word to the permit so the change does not depend on colour alone.
+
+> I added the final practical with the Dean and his tea. I drew ean’s different poses and spilled tea. I tried surprising him too soon and too late, then checked the shadow reveal at the right moment. Used AI assitance to fix `drawDeanScene` function.

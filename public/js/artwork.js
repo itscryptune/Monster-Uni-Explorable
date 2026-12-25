@@ -8,5 +8,10 @@ const drawings = {
   doorC: "assets/lost-and-found-door.png",
   doorAOpen: "assets/cafeteria-door-open.png",
   doorBOpen: "assets/library-door-open.png",
-  doorCOpen: "assets/lost-and-found-door-open.png"
+  doorCOpen: "assets/lost-and-found-door-open.png",
+  deanStanding: "assets/dean-standing.png",
+  deanDrinking: "assets/dean-drinking.png",
+  deanAway: "assets/dean-looking-away.png",
+  deanScared: "assets/dean-scared.png",
+  deanSpill: "assets/dean-spilled-tea.png"
 };

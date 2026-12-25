@@ -37,6 +37,7 @@ function inkShape(g,draw,fill=null,stroke=pen,width=1.9){
   if(fill){g.fillStyle=fill;g.fill();}
   if(stroke){g.strokeStyle=stroke;g.lineWidth=width;g.stroke();}
 }
+const pagePaper = "#fcf9ef";
 const characters = {};
 const characterReady = Promise.all(Object.entries(drawings).map(([name,src])=>{
   const image=new Image();
