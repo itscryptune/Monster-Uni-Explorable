@@ -14,3 +14,5 @@
 > I added the hallway with three doors I took from `canva` and two fixed crowds sets. Watching them made it easier to see why one hiding place is better than another. Also cleared the arrival timer when leaving the lab. Used Ai to fix the issue with the `door.js`
 
 > I just noticed i missied to commit `.prettierrc`. I am not sure how it was outside of my git. Making sure it gets commited now.
+
+> I added the desk trials using the existing monster photos. Kept the tile buttons in place when guessing, and added a colour word to the permit so the change does not depend on colour alone.

@@ -10,6 +10,7 @@ const pages = [
   { title: "Shadow Science", show: shadowLesson },
   { title: "Sneaking", show: sneakLesson },
   { title: "Doorology", show: doorLesson, leave: leaveDoors },
+  { title: "Human Studies", show: memoryLesson, leave: leaveMemory },
   { title: "Finished for now", show: finished }
 ];
 
@@ -31,6 +32,7 @@ function resetProgress() {
   shadowRound=0; shadowDistance=3; shadowPassed=false;
   sneakRound=0; path=[]; routePassed=false;
   doorRound=0; chosenDoor=-1; resetDoorTrial();
+  clearTimeout(memoryTimer); memoryRound=0; memoryView="before"; memoryGuesses=[]; memoryPassed=false;
 }
 
 function startStudent(name) {

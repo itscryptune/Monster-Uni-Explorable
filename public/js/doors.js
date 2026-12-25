@@ -70,7 +70,7 @@ function doorLesson(){
     '</div>' +
     '<div class="actions">' +
     '<button class="btn" id="runDoor" disabled>Watch 10 students →</button>' +
-    '<button class="btn" id="doorNext" disabled>'+(doorRound===0?'Later that day →':'Finish this lesson →')+'</button>' +
+    '<button class="btn" id="doorNext" disabled>'+(doorRound===0?'Later that day →':'Off to Human Studies →')+'</button>' +
     '</div>' +
     '<div class="note" id="doorFeedback" role="status">' +
     '</div>' +

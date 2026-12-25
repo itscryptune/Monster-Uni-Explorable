@@ -2,6 +2,7 @@ const drawings = {
   pink: "assets/bogg.png",
   green: "assets/moss.png",
   torch: "assets/torch.png",
+  one: "assets/iggy.png",
   doorA: "assets/cafeteria-door.png",
   doorB: "assets/library-door.png",
   doorC: "assets/lost-and-found-door.png",
