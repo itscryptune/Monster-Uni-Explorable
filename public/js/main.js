@@ -8,6 +8,7 @@ let student = "";
 const pages = [
   { title: "Admissions", show: admission },
   { title: "Shadow Science", show: shadowLesson },
+  { title: "Sneaking", show: sneakLesson },
   { title: "Finished for now", show: finished }
 ];
 
@@ -26,6 +27,7 @@ function go(n) {
 
 function resetProgress() {
   shadowRound=0; shadowDistance=3; shadowPassed=false;
+  sneakRound=0; path=[]; routePassed=false;
 }
 
 function startStudent(name) {

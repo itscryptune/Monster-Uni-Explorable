@@ -32,7 +32,7 @@ function shadowLesson(){
     '<p class="explain" id="shadowExplanation" hidden>' +
     '</p>' +
     '<div class="actions">' +
-    '<button class="btn" id="shadowNext" disabled>'+(shadowRound===0?'Try again with a bigger room →':'Finish this lesson →')+'</button>' +
+    '<button class="btn" id="shadowNext" disabled>'+(shadowRound===0?'Try again with a bigger room →':'Off to Sneaking →')+'</button>' +
     '</div>' +
     '</article>';
   function update(){
