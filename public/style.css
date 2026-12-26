@@ -55,6 +55,9 @@ main:has(.hero) { padding-bottom:0; }
 .hero input[type=text] { width:0; flex:1; min-width:0; max-width:250px; border-color:var(--line); }
 .hero .btn { flex-shrink:0; white-space:nowrap; }
 
+.hero .name-error { color:var(--rust); font-size:14px; margin:8px 0 0; }
+.hero input[aria-invalid="true"] { border-color:var(--rust); }
+
 canvas { display:block; width:100%; height:auto; }
 
 .enrollment { border-top:1px solid var(--line); padding-top:19px; margin-top:23px; }
@@ -70,8 +73,17 @@ input[type=text] { background:var(--white); color:var(--ink); border:1px solid v
 .nav { display:flex; justify-content:space-between; gap:10px; align-items:center; margin:10px auto 0; font-size:13px; color:var(--muted); }
 .nav button { color:var(--green); border:0; background:none; padding:8px 0; text-decoration:underline; font-size:13px; }
 
-.course { max-width:850px; margin:auto; }
+.course { max-width:850px; margin:auto; text-align:center; }
 .course-head { display:block; }
+.course-head p { max-width:740px; margin:0 auto 14px; text-wrap:balance; }
+.course h2 { text-wrap:balance; }
+.course > p:not(.lab-intro), .course > .note, #routeExplain, #memoryExplain {
+  max-width:760px;
+  margin-left:auto;
+  margin-right:auto;
+}
+.course > .actions, .course > .final-actions { justify-content:center; }
+.course .board, .course .final-art { text-align:left; }
 
 .board {
   border:1px solid var(--lab-frame);
@@ -86,8 +98,8 @@ input[type=range]{flex:1; accent-color:var(--rust); min-width:80px; width:100%;}
 .note.good { color:var(--green); font-weight:bold; }
 .note.bad { color:var(--rust); }
 
-.lab-intro { max-width:760px; font-size:19px; line-height:1.48; margin:0 0 16px; }
-.lab-title { margin:0 0 13px; }
+.lab-intro { max-width:760px; font-size:19px; line-height:1.48; margin:0 auto 16px; text-wrap:balance; }
+.lab-title { margin:0 auto 13px; }
 
 .explain { color:#454739; font-size:16px; padding:0 0 4px; }
 .shadow-controls { padding:9px 18px 15px; border-top:1px solid var(--line); }

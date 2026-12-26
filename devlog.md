@@ -20,3 +20,5 @@
 > I added the final practical with the Dean and his tea. I drew ean’s different poses and spilled tea. I tried surprising him too soon and too late, then checked the shadow reveal at the right moment. Used AI assitance to fix `drawDeanScene` function.
 
 > I added the Monster University diploma and print layout. The Enroll another monster button uses the same reset logic as changing the student name. 
+
+> I made monster names compulsory instead of using the preview fallback. Centered the lab headings, text and navigation actions.

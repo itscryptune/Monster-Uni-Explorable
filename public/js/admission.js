@@ -11,15 +11,30 @@ function admission(){
     '<div id="enroll" class="enrollment">' +
     '<label class="label" for="studentName">What’s your name?</label>' +
     '<div class="field">' +
-    '<input type="text" id="studentName" maxlength="32" placeholder="e.g. Bogsworth" value="'+escapeHTML(student)+'">' +
+    '<input type="text" id="studentName" maxlength="32" placeholder="Your Monster Name" required aria-describedby="nameError" value="'+escapeHTML(student)+'">' +
     '<button class="btn" type="button" id="enrollButton">Enroll me →</button>' +
     '</div>' +
+    '<p class="name-error" id="nameError" role="alert" hidden>Please enter your monster name.</p>' +
     '</div>' +
     '</div>';
   const nameInput=el("studentName");
+  const nameError=el("nameError");
   function enroll(){
-    startStudent(nameInput.value.trim() || "Monster");
+    const name=nameInput.value.trim();
+    if(!name){
+      nameError.hidden=false;
+      nameInput.setAttribute("aria-invalid","true");
+      nameInput.focus();
+      return;
+    }
+    startStudent(name);
   }
+  nameInput.oninput=()=>{
+    if(nameInput.value.trim()){
+      nameError.hidden=true;
+      nameInput.removeAttribute("aria-invalid");
+    }
+  };
   el("enrollButton").onclick=enroll;
   nameInput.onkeydown=e=>{
     if(e.key==="Enter"&&!e.isComposing){e.preventDefault();enroll();}
