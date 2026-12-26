@@ -48,7 +48,7 @@ function finalExam(){
     '<button class="btn secondary" id="waitDean">Wait a little →</button>' +
     '<button class="btn rust" id="boo">BOO!</button>' +
     '<button class="btn secondary" id="tryDean" hidden>Try again</button>' +
-    '<button class="btn" id="graduate" hidden>Finish the practical →</button>' +
+    '<button class="btn" id="graduate" hidden>Collect my degree →</button>' +
     '</div>' +
     '<p class="final-reaction" id="deanQuote" hidden>' +
     '</p>' +

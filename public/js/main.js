@@ -12,7 +12,7 @@ const pages = [
   { title: "Doorology", show: doorLesson, leave: leaveDoors },
   { title: "Human Studies", show: memoryLesson, leave: leaveMemory },
   { title: "Final exam", show: finalExam },
-  { title: "Finished for now", show: finished }
+  { title: "Graduation", show: graduation }
 ];
 
 function render() {
@@ -45,11 +45,6 @@ function startStudent(name) {
 
 function next() {
   go(page + 1);
-}
-
-
-function finished() {
-  scene.innerHTML = '<article class="course"><h2>Finished for now.</h2><p>Use Back to revisit the experiment.</p></article>';
 }
 characterReady.then(() => {
   const missing = Object.keys(drawings).filter(name => !characters[name]);
