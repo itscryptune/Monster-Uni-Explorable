@@ -22,3 +22,5 @@
 > I added the Monster University diploma and print layout. The Enroll another monster button uses the same reset logic as changing the student name. 
 
 > I made monster names compulsory instead of using the preview fallback. Centered the lab headings, text and navigation actions.
+
+> I created the `README.md`.
