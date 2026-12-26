@@ -24,3 +24,5 @@
 > I made monster names compulsory instead of using the preview fallback. Centered the lab headings, text and navigation actions.
 
 > I created the `README.md`.
+
+> I found that going back from the second shadow room skipped the first one. Both rooms were sharing a single page. Made them separate navigation steps and kept their slider values separately. Added a test to check the Back and forward flow.

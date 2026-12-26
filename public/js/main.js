@@ -7,7 +7,8 @@ let student = "";
 
 const pages = [
   { title: "Admissions", show: admission },
-  { title: "Shadow Science", show: shadowLesson },
+  { title: "Shadow Science", show: () => showShadow(0) },
+  { title: "Shadow Science", show: () => showShadow(1) },
   { title: "Sneaking", show: sneakLesson },
   { title: "Doorology", show: doorLesson, leave: leaveDoors },
   { title: "Human Studies", show: memoryLesson, leave: leaveMemory },
@@ -30,7 +31,7 @@ function go(n) {
 }
 
 function resetProgress() {
-  shadowRound=0; shadowDistance=3; shadowPassed=false;
+  shadowRound=0; shadowDistance=3; shadowPassed=false; shadowDistances=[3,2.4];
   sneakRound=0; path=[]; routePassed=false;
   doorRound=0; chosenDoor=-1; resetDoorTrial();
   clearTimeout(memoryTimer); memoryRound=0; memoryView="before"; memoryGuesses=[]; memoryPassed=false;

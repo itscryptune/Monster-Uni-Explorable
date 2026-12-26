@@ -1,4 +1,11 @@
 let shadowRound = 0, shadowDistance = 3, shadowPassed = false;
+let shadowDistances = [3,2.4];
+
+function showShadow(round){
+  shadowRound=round;
+  shadowDistance=shadowDistances[round];
+  shadowLesson();
+}
 
 function shadowHeight(wall,distance){return wall/distance;}
 function shadowLesson(){
@@ -37,6 +44,7 @@ function shadowLesson(){
     '</article>';
   function update(){
     shadowDistance=Number(el("distance").value);
+    shadowDistances[shadowRound]=shadowDistance;
     const height=shadowHeight(wall,shadowDistance);
     shadowPassed=height===3;
     el("distanceValue").textContent=shadowDistance.toFixed(1)+" m from torch";
@@ -49,7 +57,7 @@ function shadowLesson(){
     drawShadow(wall,shadowDistance);
   }
   el("distance").oninput=update;
-  el("shadowNext").onclick=()=>{if(!shadowPassed)return;if(shadowRound===0){shadowRound=1;shadowDistance=2.4;shadowLesson();window.scrollTo(0,0);}else next();};
+  el("shadowNext").onclick=()=>{if(shadowPassed)next();};
   update();
 }
 
