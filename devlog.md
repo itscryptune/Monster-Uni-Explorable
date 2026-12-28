@@ -26,3 +26,5 @@
 > I created the `README.md`.
 
 > I found that going back from the second shadow room skipped the first one. Both rooms were sharing a single page. Made them separate navigation steps and kept their slider values separately. Added a test to check the Back and forward flow.
+
+> I found out that the `prettier` made my javascript not so easier to read and pretty much gobsmacked. I simplified things and improved readability like using indentation etc. 
